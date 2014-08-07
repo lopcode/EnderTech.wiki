@@ -1,0 +1,35 @@
+# Ender Tank
+_Correct for build 204_
+## Overview
+The Ender Tank makes use of Tesseracts and other Thermal Expansion items, as well as energy, to store large amounts of fluid in a relatively small space.
+
+## Components
+A tank has the following requirements in order to assemble:
+* It must be a cuboid,
+* It must have dimensions of 3x3x3 to 8x8x10,
+* The structure must consist of:
+ * Ender Tank Frames for the frame,
+ * At least one Ender Tank Valve,
+ * At least one Ender Tank Energy Input,
+ * One Ender Tank Controller,
+ * Either  Ender Tank Frames or Ender Tank Glass for the sides.
+
+You must supply it with RF in order to input or output fluid. The rate is currently 1 RF per mB - meaning a standard Thermal Expansion Dynamo can power one bucket (1000mB) every second (20 ticks). If you don't have enough energy to extract liquid, it will simply taunt you.
+
+### Ender Tank Frame
+![](https://github.com/Drayshak/EnderTech/blob/master/recipes/frame.png)
+
+### Ender Tank Valve
+![](https://github.com/Drayshak/EnderTech/blob/master/recipes/valve.png)
+
+### Ender Tank Energy Input
+![](https://github.com/Drayshak/EnderTech/blob/master/recipes/energy_input.png)
+
+### Ender Tank Controller
+![](https://github.com/Drayshak/EnderTech/blob/master/recipes/controller.png)
+
+### Ender Tank Glass
+![](https://github.com/Drayshak/EnderTech/blob/master/recipes/glass.png)
+
+## Example
+![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/ender_tank_small.png)
