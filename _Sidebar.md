@@ -1,7 +1,7 @@
 [Home](https://github.com/Drayshak/EnderTech/wiki)
 
-# Items
+### Items
 [Exchanger](https://github.com/Drayshak/EnderTech/wiki/Exchanger)
 
-# Multiblock Structures
+### Multiblock Structures
 [Ender Tank](https://github.com/Drayshak/EnderTech/wiki/Ender-Tank)
