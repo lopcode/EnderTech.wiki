@@ -1,7 +1,7 @@
 # Ender Tank
 _Correct for build 204_
 ## Overview
-The Ender Tank makes use of Tesseracts and other Thermal Expansion items, as well as energy, to store large amounts of fluid in a relatively small space.
+The Ender Tank is a multiblock cuboid with a hollow interior, that makes use of Tesseracts and other Thermal Expansion items, as well as energy, to store large amounts of fluid in a relatively small space.
 
 ## Components
 A tank has the following requirements in order to assemble:
