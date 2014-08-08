@@ -9,4 +9,4 @@ Things that are mostly done:
 Things that are in progress:
 * Recipes,
 * Ender/Charged Ender creation and management,
-* Teleportation infrastructure.
+* Teleportation mechanic (including blocks, tiles, recipes).
