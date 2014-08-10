@@ -1,5 +1,5 @@
 # Ender Tank
-_Correct for build 204_
+_Correct for build 221_
 ## Overview
 The Ender Tank is a multiblock cuboid with a hollow interior, that makes use of Tesseracts and other Thermal Expansion items, as well as energy, to store large amounts of fluid in a relatively small space.
 
@@ -11,9 +11,9 @@ A tank has the following requirements in order to assemble:
 * It must have dimensions of 3x3x3 to 8x8x10,
 * The structure must consist of:
  * Ender Tank Frames for the frame,
- * At least one Ender Tank Valve in the frame,
- * At least one Ender Tank Energy Input in the frame,
- * One Ender Tank Controller in the frame,
+ * One Ender Tank Controller in the frame (in place of one of the frames),
+ * At least one Ender Tank Valve anywhere except the interior,
+ * At least one Ender Tank Energy Input anywhere except the interior
  * Either Ender Tank Frames or Ender Tank Glass for the sides,
  * The interior must be hollow.
 
@@ -36,3 +36,6 @@ You must supply it with RF in order to input or output fluid. The rate is curren
 
 ## Example
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/ender_tank_small.png)
+
+## Changes
+* _Build 221_: Made it possible to put Valves and Energy Inputs anywhere in the outer structure
