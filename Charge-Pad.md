@@ -8,7 +8,7 @@ There are multiple tiers, matching some of Thermal Expansion's:
 * Resonant,
 * Redstone.
 
-It has fancy particle effects.
+It has fancy particle effects. The textures as of build 240 are placeholders.
 
 ## Recipes
 ### Redstone Charge Pad
