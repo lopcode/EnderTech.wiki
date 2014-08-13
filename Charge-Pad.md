@@ -8,6 +8,8 @@ There are multiple tiers, matching some of Thermal Expansion's:
 * Resonant,
 * Redstone.
 
+It has fancy particle effects.
+
 ## Recipes
 ### Redstone Charge Pad
 ![](https://github.com/Drayshak/EnderTech/blob/master/recipes/charge_pad_redstone.png)
