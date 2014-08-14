@@ -17,6 +17,7 @@ A tank has the following requirements in order to assemble:
  * Either Ender Tank Frames or Ender Tank Glass for the sides,
  * The interior must be hollow.
 
+## Usage
 You must supply it with RF in order to input or output fluid. The rate is currently 1 RF per mB - meaning a standard Thermal Expansion Dynamo can power 1.6 buckets of change every second (20 ticks). If you don't have enough energy to extract fluid, it will simply taunt you.
 
 ### Ender Tank Frame
