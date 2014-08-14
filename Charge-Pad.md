@@ -1,7 +1,7 @@
 # Charge Pad
-_Correct for build 240_
+_Correct for build 242_
 ## Overview
-The Charge Pad is an RF powered block that transmits energy in to items in your inventory (including your armour), splitting it evenly between them.
+The Charge Pad is an RF powered block that transmits energy in to items in your inventory (including your armour), and items on the ground, splitting it evenly between them.
 
 There are multiple tiers, matching some of Thermal Expansion's:
 * Creative,
@@ -28,3 +28,6 @@ There is a loss of between 50% (> 1 block away) and 0% (~ 0.5 blocks away). Ther
 
 ### Horizontal Charge Pad
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/charge_pad_horizontal.png)
+
+### Charging Items
+![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/charge_pad_items.png)
