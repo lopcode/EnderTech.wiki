@@ -5,7 +5,7 @@ This Wiki will contain documentation of items, blocks and mechanics in the mod (
 Things that are mostly done:
 * Exchanger,
 * Tanks,
-* Charge Pads (minus textures).
+* Charge Pads.
 
 Things that are in progress:
 * Recipes,
