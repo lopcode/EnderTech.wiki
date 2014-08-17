@@ -1,9 +1,12 @@
 # Ender Tank
-_Correct for build 221_
+_Correct for build 267_
 ## Overview
 The Ender Tank is a multiblock cuboid with a hollow interior, that makes use of Tesseracts and other Thermal Expansion items, as well as energy, to store large amounts of fluid in a relatively small space.
 
 By default it can store 64 buckets per interior block, though this is configurable.
+
+## Caution
+Upgrading tanks is still a work in progress. It will probably work, but be very careful when joining two structures together. If you find you can't place an Ender Tank block down next to another one, it means both structures have data in them, and placing the block would destroy one of them. If you can duplicate, or lose tank contents unexpectedly, please let me know.
 
 ## Components
 A tank has the following requirements in order to assemble:
