@@ -45,4 +45,5 @@ You must supply it with RF in order to input or output fluid. The rate is curren
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/ender_tank_small.png)
 
 ## Changes
+* _Build 267_: Some important changes were made to make upgrading tanks safer
 * _Build 221_: Made it possible to put Valves and Energy Inputs anywhere in the outer structure
