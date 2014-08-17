@@ -8,6 +8,9 @@ By default it can store 64 buckets per interior block, though this is configurab
 ## Caution
 Upgrading tanks is still a work in progress. It will probably work, but be very careful when joining two structures together. If you find you can't place an Ender Tank block down next to another one, it means both structures have data in them, and placing the block would destroy one of them. If you can duplicate, or lose tank contents unexpectedly, please let me know.
 
+## Modifying Existing Tanks
+Ender Tanks will transfer their contents up to the last remaining block in a previously formed structure. Be warned - this means that if you split a tank in half, one half will contain nothing and the other half will contain the previous contents, even though it's not formed yet. Right click the tank to find out which half the contents got transferred to before you break it completely!
+
 ## Components
 A tank has the following requirements in order to assemble:
 * It must be a cuboid,
