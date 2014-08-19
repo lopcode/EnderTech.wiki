@@ -1,5 +1,5 @@
 # Exchanger
-_Correct for build 204_
+_Correct for build 269_
 ## Overview
 The Exchanger is an RF powered item that can swap blocks in the world with blocks from your inventory. There are multiple tiers, matching some of Thermal Expansion's:
 * Creative,
@@ -9,6 +9,8 @@ The Exchanger is an RF powered item that can swap blocks in the world with block
 The Creative Exchanger does not require items to be in your inventory to replace them in the world, nor does it require energy to function.
 
 Exchangers can store their constituent capacitor's amount of RF (The Resonant Exchanger can store 10 million RF and the Redstone Exchanger can store 2 million RF).
+
+Harder blocks take more RF to break, as do items further away from the point of use. For example, by default, some a block of cobblestone ~8 blocks away takes approximately 6000 RF to break, whereas a block of obsidian the same distance away can take up to 12000 RF to break.
 
 ## Recipes
 ![](https://github.com/Drayshak/EnderTech/blob/master/recipes/exchangers.png)
