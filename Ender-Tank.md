@@ -1,5 +1,5 @@
 # Ender Tank
-_Correct for build 267_
+_Correct for build 273_
 ## Overview
 The Ender Tank is a multiblock cuboid with a hollow interior, that makes use of Tesseracts and other Thermal Expansion items, as well as energy, to store large amounts of fluid in a relatively small space.
 
@@ -44,5 +44,6 @@ You must supply it with RF in order to input or output fluid. The rate is curren
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/ender_tank_small.png)
 
 ## Changes
+* _Build 273_: Add a warning message on wrenching the last tank block
 * _Build 267_: Some important changes were made to make upgrading tanks safer
 * _Build 221_: Made it possible to put Valves and Energy Inputs anywhere in the outer structure
