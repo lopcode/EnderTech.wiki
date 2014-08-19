@@ -35,3 +35,6 @@ By default, Page Up and Page Down will alter the affecting radius of the Exchang
 
 ## Radius hilighted
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/exchanger_radius_hilighted.png)
+
+## Changes
+* _Build 269_: Made block exchange cost variable depending on the radius and type of block
