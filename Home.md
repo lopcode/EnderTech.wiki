@@ -7,8 +7,12 @@ Things that are mostly done:
 * Tanks,
 * Charge Pads.
 
-Things that are in progress:
+Things are are partially done:
 * Recipes,
+* Charged Ender.
+
+Things that are in progress:
+* Item additions for recipes,
 * Ender/Charged Ender creation and management,
 * Teleportation mechanic (including blocks, tiles, recipes).
 
