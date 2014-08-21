@@ -12,6 +12,7 @@ Things are are partially done:
 * Charged Ender.
 
 Things that are in progress:
+* GUIs,
 * Item additions for recipes,
 * Ender/Charged Ender creation and management,
 * Teleportation mechanic (including blocks, tiles, recipes).
