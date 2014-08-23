@@ -9,10 +9,10 @@ Things that are mostly done:
 
 Things are are partially done:
 * Recipes,
-* Charged Ender.
+* Charged Ender,
+* GUIs.
 
 Things that are in progress:
-* GUIs,
 * Item additions for recipes,
 * Ender/Charged Ender creation and management,
 * Teleportation mechanic (including blocks, tiles, recipes).
