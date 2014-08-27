@@ -1,5 +1,5 @@
 # Exchanger
-_Correct for build 269_
+_Correct for build 304_
 ## Overview
 The Exchanger is an RF powered item that can swap blocks in the world with blocks from your inventory. There are multiple tiers, matching some of Thermal Expansion's:
 * Creative,
@@ -14,6 +14,9 @@ Harder blocks take more RF to break, as do blocks further away from the point of
 
 ## Recipes
 ![](https://github.com/Drayshak/EnderTech/blob/master/recipes/exchangers.png)
+
+### Redstone to Resonant Exchanger Upgrade
+![](https://github.com/Drayshak/EnderTech/blob/master/recipes/exchanger_redstone_upgrade.png)
 
 ## Usage
 Shift and right-click on a block that does not have a Tile Entity, and is not 'soft' (one hit to break), to select it. A green outline is shown around a candidate block if it is suitable for exchange, otherwise a red line is shown.
@@ -37,4 +40,5 @@ By default, Page Up and Page Down will alter the affecting radius of the Exchang
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/exchanger_radius_hilighted.png)
 
 ## Changes
+* _Build 304_: Added upgrade recipe from Redstone to Resonant Exchanger
 * _Build 269_: Made block exchange cost variable depending on the radius and type of block
