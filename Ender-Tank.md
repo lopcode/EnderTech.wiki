@@ -1,9 +1,9 @@
 # Ender Tank
-_Correct for build 273_
+_Correct for build 304_
 ## Overview
 The Ender Tank is a multiblock cuboid with a hollow interior, that makes use of Tesseracts and other Thermal Expansion items, as well as energy, to store large amounts of fluid in a relatively small space.
 
-By default it can store 64 buckets per interior block, though this is configurable.
+By default it can store 128 buckets per interior block, though this is configurable.
 
 ## Modifying Existing Tanks
 Ender Tanks will transfer their contents up to the last remaining block in a previously formed structure. Be warned - this means that if you split a tank in half, one half will contain nothing and the other half will contain the previous contents, even though it's not formed yet.
@@ -44,6 +44,7 @@ You must supply it with RF in order to input or output fluid. The rate is curren
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/ender_tank_small.png)
 
 ## Changes
+* _Build 304_: Doubled default storage multiplier
 * _Build 273_: Add a warning message on wrenching the last tank block
 * _Build 267_: Some important changes were made to make upgrading tanks safer
 * _Build 221_: Made it possible to put Valves and Energy Inputs anywhere in the outer structure
