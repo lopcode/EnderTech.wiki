@@ -1,5 +1,5 @@
 # Charge Pad
-_Correct for build 246_
+_Correct for build 309_
 ## Overview
 The Charge Pad is an RF powered block that transmits energy in to items in your inventory (including your armour), and items on the ground, splitting it evenly between them.
 
@@ -8,7 +8,7 @@ There are multiple tiers, matching some of Thermal Expansion's:
 * Resonant,
 * Redstone.
 
-It has fancy particle effects. The textures as of build 240 are placeholders.
+It has fancy particle effects. You can also rotate them with a wrench. Potatoes may have adverse effects on the functioning of the Charge Pad.
 
 ## Recipes
 ### Redstone Charge Pad
@@ -33,4 +33,5 @@ There is a loss of between 50% (> 1 block away) and 0% (~ 0.5 blocks away). Ther
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/charge_pad_items.png)
 
 ##Changes
-* _Build 246_: Became stable. Items have their lifetime set to Integer.MAX when they get a charge.
+* _Build 309_: You can now rotate Charge Pads with compatible tools
+* _Build 246_: Became stable. Items have their lifetime set to Integer.MAX when they get a charge
