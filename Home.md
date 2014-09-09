@@ -5,12 +5,13 @@ This Wiki will contain documentation of items, blocks and mechanics in the mod (
 Things that are mostly done:
 * Exchanger,
 * Tanks,
-* Charge Pads.
+* Charge Pads,
+* Health Pads,
+* Recipes,
+* GUIs.
 
 Things are are partially done:
-* Recipes,
-* Charged Ender,
-* GUIs.
+* Charged Ender.
 
 Things that are in progress:
 * Item additions for recipes,
