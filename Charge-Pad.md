@@ -1,5 +1,5 @@
 # Charge Pad
-_Correct for build 309_
+_Correct for build 341_
 ## Overview
 The Charge Pad is an RF powered block that transmits energy in to items in your inventory (including your armour), and items on the ground, splitting it evenly between them.
 
