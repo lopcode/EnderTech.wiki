@@ -40,5 +40,6 @@ By default, Page Up and Page Down will alter the affecting radius of the Exchang
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/exchanger_radius_hilighted.png)
 
 ## Changes
+* _Build 394_: Will no longer exchange the last item in a stack when used by a Fake Player (eg Autonomous Activator)
 * _Build 304_: Added upgrade recipe from Redstone to Resonant Exchanger
 * _Build 269_: Made block exchange cost variable depending on the radius and type of block
