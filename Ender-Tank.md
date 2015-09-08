@@ -44,6 +44,7 @@ You must supply it with RF in order to input or output fluid. The rate is curren
 ![](https://github.com/Drayshak/EnderTech/blob/master/screenshots/ender_tank_small.png)
 
 ## Changes
+* _Build 396_: Maximum allowable multiplier configuration limit removed
 * _Build 304_: Doubled default storage multiplier
 * _Build 273_: Add a warning message on wrenching the last tank block
 * _Build 267_: Some important changes were made to make upgrading tanks safer
